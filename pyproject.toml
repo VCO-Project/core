@@ -1,0 +1,18 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "vco"
+version = "0.1.0"
+description = "Reference implementation of VCO — Version Control Open"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = ["click>=8.1"]
+
+[project.scripts]
+vco = "vco.cli:cli"
+
+[tool.maturin]
+python-source = "python"
+module-name = "vco._vco" 
